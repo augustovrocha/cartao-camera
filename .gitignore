@@ -1,0 +1,14 @@
+# configuração com a senha da câmera: nunca publicar
+camera.json
+
+# log e cache
+*.log
+*.log.*
+cache/
+__pycache__/
+*.pyc
+
+# gravações baixadas em testes
+*.m2ts
+*.ts
+*.dav
